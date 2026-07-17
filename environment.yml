@@ -1,0 +1,14 @@
+name: circle-mech-int
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pytorch
+  - cpuonly
+  - jupyter
+  - ipykernel
+  - pandas
+  - matplotlib
+  - seaborn
